@@ -25,12 +25,12 @@
     "postinstall": "git config core.hooksPath .githooks || true"
   },
   "dependencies": {
-    "vue": "3.5.46",
-    "vue-router": "5.5.3"
+    "vue": "3.5.47",
+    "vue-router": "5.6.1"
   },
   "devDependencies": {
     "@types/node": "24.19.4",
-    "@vitejs/plugin-vue": "6.0.11",
+    "@vitejs/plugin-vue": "6.1.1",
     "@vitest/coverage-v8": "5.1.2",
     "@vue/eslint-config-typescript": "14.9.0",
     "@vue/test-utils": "2.6.0",
