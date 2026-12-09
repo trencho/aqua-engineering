@@ -6,7 +6,7 @@
   "type": "module",
   "packageManager": "yarn@4.19.0+sha512.2cb9e5a36f7f11f2bc6ff444830d87368d419e0d83b6a0fb6077d3e6fed0f476c9514dff4ba4d84b049bd34ef32954e550f264ad2fbbfebcba6c89e869530bba",
   "engines": {
-    "node": ">=24"
+    "node": ">=26"
   },
   "scripts": {
     "dev": "vite",
@@ -29,7 +29,7 @@
     "vue-router": "5.6.1"
   },
   "devDependencies": {
-    "@types/node": "24.19.4",
+    "@types/node": "26.6.11",
     "@vitejs/plugin-vue": "6.1.1",
     "@vitest/coverage-v8": "5.1.2",
     "@vue/eslint-config-typescript": "14.9.0",

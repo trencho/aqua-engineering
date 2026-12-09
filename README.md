@@ -16,9 +16,10 @@ yarn dev
 
 English at `http://localhost:5173/`, Macedonian at `http://localhost:5173/mk`.
 
-Requires Node 24, pinned in `.nvmrc`, and Yarn 4, pinned in `package.json`'s `packageManager`
-field. Run `corepack enable` once and the right Yarn is used automatically; a bare `yarn` from a
-global install is likely to be 1.x and will not work here.
+Requires Node 26, pinned in `.nvmrc`, and Yarn 4, pinned in `package.json`'s `packageManager`
+field. Node 26 does not ship corepack, so run `npm install -g corepack@0.36.0 && corepack enable`
+once and the right Yarn is used automatically; a bare `yarn` from a global install is likely to be
+1.x and will not work here.
 
 ## Scripts
 
